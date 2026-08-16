@@ -24,7 +24,7 @@ export default function Footer() {
           {/* Branding */}
           <div>
             <Image
-              src="/images/wb-logo.png"
+              src="/images/wb_logo_new.png"
               alt="World Blazing Logo"
               width={200}
               height={200}

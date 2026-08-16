@@ -1,6 +1,7 @@
 'use client'
 import Link from 'next/link';
 import React from 'react';
+import { usePathname } from 'next/navigation';
 import {
   IconHome,
   IconInfoCircle,
@@ -14,7 +15,7 @@ import {
 } from '@tabler/icons-react';
 import { useTheme } from '@/providers/theme-provider';
 import Image from 'next/image';
-import Logo from '../../../public/images/wb-logo.png';
+import Logo from '../../../public/images/wb_logo_new.png';
 
 type DropdownItem = {
   title: string;
@@ -83,8 +84,14 @@ const navItems: NavItem[] = [
 
 export const NavbarUi = () => {
   const { theme, toggleTheme } = useTheme();
+  const pathname = usePathname();
   const [menuOpen, setMenuOpen] = React.useState(false);
   const [servicesOpen, setServicesOpen] = React.useState(false);
+
+  const isActive = (href?: string) => {
+    if (!href) return false;
+    return pathname === href || pathname.startsWith(href + '/');
+  };
 
   const closeMobileMenu = () => {
     setMenuOpen(false);
@@ -132,9 +139,13 @@ export const NavbarUi = () => {
             ) : (
               <Link
                 href={item.href ?? '#'}
-                className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-zinc-600 dark:text-neutral-200 transition hover:bg-zinc-50 dark:hover:bg-neutral-900 dark:hover:text-white"
+                className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium transition ${
+                  isActive(item.href)
+                    ? 'bg-zinc-900 text-white dark:bg-white dark:text-zinc-900'
+                    : 'text-zinc-600 dark:text-neutral-200 hover:bg-zinc-50 dark:hover:bg-neutral-900 dark:hover:text-white'
+                }`}
               >
-                <span className="h-4 w-4 text-neutral-500 dark:text-neutral-300">{item.icon}</span>
+                <span className="h-4 w-4">{item.icon}</span>
                 {item.title}
               </Link>
             )}
@@ -212,9 +223,13 @@ export const NavbarUi = () => {
                 <Link
                   href={item.href ?? '#'}
                   onClick={closeMobileMenu}
-                  className="flex items-center gap-2 rounded-2xl px-4 py-3 text-sm text-zinc-700 transition hover:bg-zinc-50 dark:text-neutral-200 dark:hover:bg-neutral-800"
+                  className={`flex items-center gap-2 rounded-2xl px-4 py-3 text-sm transition ${
+                    isActive(item.href)
+                      ? 'bg-zinc-900 text-white dark:bg-white dark:text-zinc-900'
+                      : 'text-zinc-700 hover:bg-zinc-50 dark:text-neutral-200 dark:hover:bg-neutral-800'
+                  }`}
                 >
-                  <span className="h-4 w-4 text-neutral-500 dark:text-neutral-300">{item.icon}</span>
+                  <span className="h-4 w-4">{item.icon}</span>
                   {item.title}
                 </Link>
               )}
