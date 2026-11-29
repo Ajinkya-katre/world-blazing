@@ -9,6 +9,7 @@ import PlacementLogosSection from "@/components/placement-section";
 import FreeDemoCTA from "@/components/free-demo-cta";
 import ReviewSources from "@/components/review-sources";
 import SalaryComparisonChart from "@/components/salary-comparison-chart";
+import { YoutubeShortsSection } from "@/components/youtube-shorts-section";
 
 export default function Page() {
   return (
@@ -16,8 +17,9 @@ export default function Page() {
       <HeroSection />
       <FreeDemoCTA />
       <HomeAboutSection />
+
       <ReviewSources />
-      <SalaryComparisonChart />
+      {/* <SalaryComparisonChart /> */}
       <CoursesPage />
       <PlacementLogosSection />
       <section className="py-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -32,6 +34,7 @@ export default function Page() {
         </h2>
         <InfiniteMovingCards items={studentReviews} />
       </section>
+      <YoutubeShortsSection />
       <FAQSection />
     </>
   );

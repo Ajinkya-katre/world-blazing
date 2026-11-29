@@ -10,7 +10,7 @@ export default function ContactUs() {
   return (
     <div className="max-w-7xl mx-auto px-4 py-12">
       
-      <ContactUsSection scriptUrl="https://script.google.com/macros/s/AKfycbwbOGYEzpxerAll1enPNGe2eY4qsYljbFb4H4lWXu94ps4Vl6_be-KB1rVu3s820elK/exec" linkType="contact-us"  />
+      <ContactUsSection scriptUrl="https://script.google.com/macros/s/AKfycbxJOYfKdsWgqZAwNpCBv4xt8WCsC1UW1Gadok6jcEmRi-b2aYIt5EGu-bUfBnnzeOHl/exec" linkType="contact-us"  />
     </div>
   );
 }
