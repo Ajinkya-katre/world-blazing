@@ -102,7 +102,7 @@ export default function ContactUsPage({ scriptUrl, linkType }: ContactUsPageProp
         formData.append(key, value ?? "");
       });
 
-      await fetch("/api/lead", {
+      const res = await fetch("/api/lead", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -112,6 +112,10 @@ export default function ContactUsPage({ scriptUrl, linkType }: ContactUsPageProp
           ...data,
         }),
       });
+
+      if (!res.ok) {
+        throw new Error(`Lead submission failed (HTTP ${res.status})`);
+      }
 
       trackEvent({
         event: "contact_form_submitted",
