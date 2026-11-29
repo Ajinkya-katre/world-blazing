@@ -9,38 +9,33 @@ type GalleryImage = {
   alt: string;
 };
 
-const metadata = {
-  title: "Institute Gallery",
-  description:
-    "Explore classroom photos, student activities and training environment at World Blazing Programming Institute in Hadapsar Pune.",
-};
-
+// Metadata for this client page lives in ./layout.tsx.
 
 const GALLERY_IMAGES: GalleryImage[] = [
-  { src: "/gallery/1.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/2.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/3.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/4.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/5.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/6.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/7.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/8.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/9.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/10.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/11.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/12.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/13.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/14.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/15.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/16.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/17.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/18.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/19.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/20.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/21.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/22.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/23.jpeg", alt: "Students getting certificate" },
-  { src: "/gallery/24.jpeg", alt: "Students getting certificate" }
+  { src: "/gallery/1.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/2.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/3.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/4.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/5.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/6.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/7.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/8.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/9.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/10.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/11.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/12.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/13.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/14.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/15.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/16.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/17.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/18.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/19.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/20.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/21.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/22.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/23.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" },
+  { src: "/gallery/24.jpeg", alt: "Students receiving course completion certificates at World Blazing Programming Institute, Hadapsar" }
 ];
 
 export default function GallerySection() {
@@ -101,16 +96,27 @@ export default function GallerySection() {
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-300">
             Gallery
           </p>
-          <h2 className="mt-3 text-2xl md:text-3xl font-bold text-neutral-900 dark:text-neutral-50">
+          <h1 className="mt-3 text-2xl md:text-3xl font-bold text-neutral-900 dark:text-neutral-50">
             See the{" "}
             <span className="text-indigo-600 dark:text-indigo-400">
               learning environment
             </span>{" "}
-            at World Blazing
-          </h2>
+            at World Blazing Programming Institute
+          </h1>
           <p className="mt-3 text-sm md:text-base text-neutral-600 dark:text-neutral-300 max-w-2xl mx-auto">
             Real classrooms, real labs, real students — get a glimpse of how
             training happens at our Hadapsar institute.
+          </p>
+          <p className="mt-3 text-sm md:text-base text-neutral-600 dark:text-neutral-300 max-w-2xl mx-auto">
+            World Blazing Programming Institute runs classroom-based IT training
+            at Aru Palace Building, Malwadi Road, Hadapsar, Pune. Students learn
+            in small batches with trainers in the room, work on practical lab
+            exercises and build projects through their course. The photos below
+            capture moments from our centre, including certificate ceremonies
+            where students who have completed their course receive their
+            certificates. If you
+            would like to see the classrooms in person, you are welcome to visit
+            during working hours or book a free demo class.
           </p>
         </div>
 

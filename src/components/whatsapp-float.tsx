@@ -8,7 +8,7 @@ import { pushWhatsappClick } from "@/utils/dataLayer";
 export default function WhatsAppFloat() {
   const phoneNumber = "918459816185"; // your number
   const message =
-    "Hi World Blazing Institute, I want details about courses and demo class.";
+    "Hi World Blazing Programming Institute, I want details about courses and demo class.";
 
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
     message
@@ -34,7 +34,9 @@ export default function WhatsAppFloat() {
       href={whatsappUrl}
       target="_blank"
       aria-label="Chat on WhatsApp"
-      className="fixed bottom-5 right-5 z-50 flex items-center gap-2 rounded-full bg-[#25D366] px-4 py-3 text-white shadow-lg hover:scale-105 transition"
+      // Smaller icon-only circle on mobile, lifted above the iOS home bar, so it
+      // covers less of the buttons/links underneath it.
+      className="fixed right-3 bottom-[calc(0.75rem+env(safe-area-inset-bottom))] sm:bottom-5 sm:right-5 z-50 flex items-center gap-2 rounded-full bg-[#25D366] p-3 sm:px-4 sm:py-3 text-white shadow-lg hover:scale-105 transition"
       onClick={handleClick}
     >
       <MessageCircle className="h-5 w-5" />

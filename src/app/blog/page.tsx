@@ -1,6 +1,6 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 import Link from 'next/link';
 import { IconArrowRight } from '@tabler/icons-react';
 import { BLOG_POSTS } from '@/constants/blog-data';
@@ -13,7 +13,7 @@ export function Blog() {
     return (
       <div className="py-20">
         <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-3xl font-bold">Blog</h2>
+          <h1 className="text-3xl font-bold">Blog</h1>
           <p>No posts found.</p>
         </div>
       </div>
@@ -24,9 +24,9 @@ export function Blog() {
     <div className="py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-16">
-          <h2 className="text-5xl sm:text-6xl font-bold mb-6 text-neutral-900 dark:text-white">
+          <h1 className="text-5xl sm:text-6xl font-bold mb-6 text-neutral-900 dark:text-white">
             Blogs
-          </h2>
+          </h1>
           <p className="text-lg text-neutral-600 dark:text-neutral-400 max-w-2xl">
             Discover insightful resources and expert advice from our seasoned team to elevate your knowledge.
           </p>

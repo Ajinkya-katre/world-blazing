@@ -75,18 +75,33 @@ export function YoutubeShortsSection() {
                   rel="noopener noreferrer"
                   className="block rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 bg-white dark:bg-neutral-800 hover:-translate-y-1 transition-transform"
                 >
-                  {/* YouTube Embed */}
+                  {/* Thumbnail preview. The card opens the Short on YouTube, so loading
+                      5 full YouTube players here only cost ~1 MB of JS and slowed the page. */}
                   <div className="relative w-80 aspect-[9/16] bg-black">
-                    <iframe
-                      width="100%"
-                      height="100%"
-                      src={`https://www.youtube.com/embed/${short.id}`}
-                      title={short.title}
-                      frameBorder="0"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                      className="w-full h-full pointer-events-none"
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={`https://i.ytimg.com/vi/${short.id}/oar2.jpg`}
+                      onError={(e) => {
+                        e.currentTarget.onerror = null;
+                        e.currentTarget.src = `https://i.ytimg.com/vi/${short.id}/hqdefault.jpg`;
+                      }}
+                      alt={short.title}
+                      width={320}
+                      height={569}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-full object-cover"
                     />
+                    <span
+                      aria-hidden="true"
+                      className="absolute inset-0 flex items-center justify-center"
+                    >
+                      <span className="flex h-14 w-14 items-center justify-center rounded-full bg-red-600/90 shadow-lg">
+                        <svg className="ml-1 h-6 w-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                          <path d="M8 5v14l11-7z" />
+                        </svg>
+                      </span>
+                    </span>
                   </div>
 
                   {/* Title */}

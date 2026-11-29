@@ -3,9 +3,16 @@ import DemoHero from "@/components/book-demo/demo-hero";
 import TrustStrip from "@/components/book-demo/trust-strip";
 
 export const metadata = {
-  title: "Book Free Demo Class | World Blazing Programming Institute",
+  title: "Book a Free Demo Class",
   description:
     "Book a free demo class at World Blazing Programming Institute Hadapsar Pune. Learn Python, Full Stack, Data Science & more.",
+  alternates: { canonical: "/book-demo" },
+  openGraph: {
+    title: "Book a Free Demo Class | World Blazing Programming Institute",
+    description:
+      "Book a free demo class at World Blazing Programming Institute Hadapsar Pune. Learn Python, Full Stack, Data Science & more.",
+    url: "/book-demo",
+  },
 };
 
 export default function BookDemoPage() {

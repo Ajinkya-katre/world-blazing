@@ -32,6 +32,14 @@ export interface Course {
   role: string;            // career role
   outcome: string;         // learning outcome
 
+  // SEO CONTENT (unique per course)
+  intro?: string[];          // 2-4 paragraphs of unique introduction (plain text)
+  projects?: { title: string; description: string }[]; // what students build
+  learningOutcomes?: string[]; // concrete skills after the course
+  faqs?: { question: string; answer: string }[];      // visible FAQ section (no FAQPage schema)
+  relatedCourses?: string[]; // slugs of related courses
+  relatedPosts?: string[];   // slugs of related blog posts
+
   // Optional: if you want to add pricing later
   // price?: string;
 }

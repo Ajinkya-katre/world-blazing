@@ -1,14 +1,12 @@
 import Script from "next/script";
 import { Lato } from "next/font/google";
 import "./globals.css";
-import FloatingDockDemo from "@/components/floating-dock-demo";
 import { ThemeProvider } from "@/providers/theme-provider";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import Footer from "@/components/footer";
-import ThemeToggleClient from "@/components/theme-toggle.client";
-import { Suspense } from "react";
 import WhatsAppFloat from "@/components/whatsapp-float";
 import { NavbarUi } from "@/components/ui/navbar-ui";
+import { JsonLd, ORG_ID, SITE_URL } from "@/lib/seo";
 
 /* ---------------- FONT ---------------- */
 const lato = Lato({
@@ -21,7 +19,10 @@ const lato = Lato({
 export const metadata = {
   metadataBase: new URL("https://www.worldblazing.com"),
 
-  title: "World Blazing Programming Institute | Best IT Courses in Hadapsar, Pune",
+  title: {
+    default: "World Blazing Programming Institute | IT Courses in Hadapsar, Pune",
+    template: "%s | World Blazing Programming Institute",
+  },
   description:
     "World Blazing Programming Institute offers job-oriented IT training in Hadapsar, Pune. Full Stack, Python, Software Testing, Data Analytics and Digital Marketing courses with placement and career support.",
 
@@ -48,23 +49,14 @@ export const metadata = {
   creator: "World Blazing Programming Institute",
   publisher: "World Blazing Programming Institute",
   category: "Education",
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#111827" },
-  ],
 
-  alternates: {
-    canonical: "https://www.worldblazing.com",
-    languages: {
-      "en-IN": "https://www.worldblazing.com",
-    },
-  },
+  // Canonical is set per page (never here): a root-level canonical is inherited
+  // by every route and tells Google all pages are duplicates of the homepage.
 
   openGraph: {
     title: "World Blazing Programming Institute",
     description:
       "World Blazing Programming Institute in Hadapsar, Pune offers job-oriented IT courses including Full Stack Development, Python, Software Testing, Data Analytics & Digital Marketing with placement support.",
-    url: "https://www.worldblazing.com",
     siteName: "World Blazing Programming Institute",
     images: [
       {
@@ -107,8 +99,8 @@ export const metadata = {
   other: {
     "geo.region": "IN-MH",
     "geo.placename": "Hadapsar, Pune",
-    "geo.position": "18.5204;73.8567",
-    ICBM: "18.5204, 73.8567",
+    "geo.position": "18.50209;73.93112",
+    ICBM: "18.50209, 73.93112",
   },
 };
 
@@ -116,6 +108,10 @@ export const metadata = {
 export const viewport = {
   width: "device-width",
   initialScale: 1,
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#111827" },
+  ],
 };
 
 /* ---------------- ROOT LAYOUT ---------------- */
@@ -133,25 +129,32 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "EducationalOrganization",
+              "@type": ["EducationalOrganization", "LocalBusiness"],
+              "@id": ORG_ID,
               name: "World Blazing Programming Institute",
-              url: "https://www.worldblazing.com",
-              logo: "https://www.worldblazing.com/logo.png",
+              url: SITE_URL,
+              logo: `${SITE_URL}/images/wb_logo_new.png`,
+              image: `${SITE_URL}/og-image.png`,
               telephone: "+918459816185",
               email: "worldblazinginstitute@gmail.com",
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "Aru Palace Building, Malwadi Rd",
-                addressLocality: "Hadapsar",
-                addressRegion: "MH",
+                streetAddress: "Aru Palace Building, 162/A1, Malwadi Road, Hadapsar Gaon",
+                addressLocality: "Pune",
+                addressRegion: "Maharashtra",
                 postalCode: "411028",
                 addressCountry: "IN",
               },
               geo: {
                 "@type": "GeoCoordinates",
-                latitude: 18.5204,
-                longitude: 73.8567,
+                latitude: 18.50209,
+                longitude: 73.93112,
               },
+              hasMap: "https://maps.app.goo.gl/GAtmoqsoZuSFFbHC6",
+              sameAs: [
+                "https://www.instagram.com/worldblazing_programming_solution",
+                "https://www.youtube.com/@worldblazing",
+              ],
               openingHoursSpecification: [
                 {
                   "@type": "OpeningHoursSpecification",
@@ -172,8 +175,20 @@ export default function RootLayout({
                   closes: "19:00",
                 },
               ],
-              areaServed: "Hadapsar, Pune",
+              areaServed: { "@type": "City", name: "Pune" },
             }),
+          }}
+        />
+
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": `${SITE_URL}/#website`,
+            url: SITE_URL,
+            name: "World Blazing Programming Institute",
+            publisher: { "@id": ORG_ID },
+            inLanguage: "en-IN",
           }}
         />
 
@@ -194,15 +209,15 @@ export default function RootLayout({
                 },
                 {
                   "@type": "Question",
-                  name: "Does World Blazing provide placement support in Pune?",
+                  name: "Does World Blazing Programming Institute provide placement support in Pune?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Yes, World Blazing provides placement support, interview preparation, and job-ready training for students in Pune.",
+                    text: "Yes, World Blazing Programming Institute provides placement support, interview preparation, and job-ready training for students in Pune.",
                   },
                 },
                 {
                   "@type": "Question",
-                  name: "How can I book a demo class at World Blazing?",
+                  name: "How can I book a demo class at World Blazing Programming Institute?",
                   acceptedAnswer: {
                     "@type": "Answer",
                     text: "You can book a free demo class through our Contact Us page or the Book Demo section on the website.",
@@ -213,42 +228,10 @@ export default function RootLayout({
           }}
         />
 
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "BreadcrumbList",
-              itemListElement: [
-                {
-                  "@type": "ListItem",
-                  position: 1,
-                  name: "Home",
-                  item: "https://www.worldblazing.com",
-                },
-              ],
-            }),
-          }}
-        />
+        {/* BreadcrumbList is emitted per page (see breadcrumbJsonLd in lib/seo) */}
 
-        {/* Google Analytics */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-BR2WK3HFQF"
-          strategy="afterInteractive"
-        />
-        <Script
-          id="ga-script"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-BR2WK3HFQF');
-            `,
-          }}
-        />
-        {/* Google Tag Manager */}
+        {/* Google Tag Manager. GA4 (G-BR2WK3HFQF) is configured INSIDE this container,
+            so don't add a separate gtag.js here: it would count every page view twice. */}
         <Script
           id="gtm-script"
           strategy="afterInteractive"
