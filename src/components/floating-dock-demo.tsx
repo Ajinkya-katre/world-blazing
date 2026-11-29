@@ -47,7 +47,7 @@ export default function FloatingDockDemo() {
       children: [
         {
           title: "Digital Marketing",
-          href: "/digital-marketing",
+          href: "/courses/digital-marketing-course-in-hadapsar-pune",
           icon: <IconChartBar />,
         },
       ],

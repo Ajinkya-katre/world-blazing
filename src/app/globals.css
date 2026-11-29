@@ -78,8 +78,18 @@ body::before {
     radial-gradient(circle at 60% 80%, rgba(180, 255, 200, 0.35), transparent 45%);
   filter: blur(120px);
 
-  animation: auroraMove 2s ease-in-out infinite alternate;
+  /* Slow drift instead of a 2s loop: a full-screen 120px-blurred layer animating
+     constantly kept the main thread busy and hurt INP/TBT. Static on phones and for
+     reduced-motion users. */
+  animation: auroraMove 20s ease-in-out infinite alternate;
   will-change: transform;
+}
+
+@media (max-width: 767px), (prefers-reduced-motion: reduce) {
+  body::before {
+    animation: none;
+    filter: blur(60px);
+  }
 }
 
 /* Dark mode variant */

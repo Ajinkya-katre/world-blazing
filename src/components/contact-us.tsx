@@ -156,9 +156,16 @@ export default function ContactUsPage({ scriptUrl, linkType }: ContactUsPageProp
               📞 Let’s talk
             </span>
 
-            <h2 className="mt-4 text-3xl md:text-4xl font-bold">
-              Contact Us
-            </h2>
+            {/* On /contact-us this is the page's main heading; elsewhere (book-demo) it's a section heading. */}
+            {linkType === "contact-us" ? (
+              <h1 className="mt-4 text-3xl md:text-4xl font-bold">
+                Contact World Blazing Programming Institute, Hadapsar Pune
+              </h1>
+            ) : (
+              <h2 className="mt-4 text-3xl md:text-4xl font-bold">
+                Contact Us
+              </h2>
+            )}
 
             <p className="mt-3 text-neutral-600 dark:text-neutral-400 max-w-xl">
               Have questions about courses, fees, or batch timings? Reach out to
@@ -272,9 +279,9 @@ export default function ContactUsPage({ scriptUrl, linkType }: ContactUsPageProp
 
                     <Field data-invalid={fieldState.invalid}>
 
-                      <FieldLabel>Full Name *</FieldLabel>
+                      <FieldLabel htmlFor="lead-name">Full Name *</FieldLabel>
 
-                      <Input {...field} />
+                      <Input {...field} id="lead-name" autoComplete="name" />
 
                       {fieldState.error && (
                         <FieldError errors={[fieldState.error]} />
@@ -294,9 +301,9 @@ export default function ContactUsPage({ scriptUrl, linkType }: ContactUsPageProp
 
                     <Field data-invalid={fieldState.invalid}>
 
-                      <FieldLabel>Mobile Number *</FieldLabel>
+                      <FieldLabel htmlFor="lead-phone">Mobile Number *</FieldLabel>
 
-                      <Input {...field} type="tel" />
+                      <Input {...field} id="lead-phone" type="tel" autoComplete="tel" inputMode="tel" />
 
                       {fieldState.error && (
                         <FieldError errors={[fieldState.error]} />
@@ -316,9 +323,9 @@ export default function ContactUsPage({ scriptUrl, linkType }: ContactUsPageProp
 
                     <Field>
 
-                      <FieldLabel>Email</FieldLabel>
+                      <FieldLabel htmlFor="lead-email">Email</FieldLabel>
 
-                      <Input {...field} />
+                      <Input {...field} id="lead-email" type="email" autoComplete="email" />
 
                     </Field>
 
@@ -334,7 +341,7 @@ export default function ContactUsPage({ scriptUrl, linkType }: ContactUsPageProp
 
                     <Field data-invalid={fieldState.invalid}>
 
-                      <FieldLabel>Course *</FieldLabel>
+                      <FieldLabel htmlFor="lead-course">Course *</FieldLabel>
 
                       <Select
                         value={field.value}
@@ -344,7 +351,7 @@ export default function ContactUsPage({ scriptUrl, linkType }: ContactUsPageProp
                         }}
                       >
 
-                        <SelectTrigger>
+                        <SelectTrigger id="lead-course" aria-label="Course">
                           <SelectValue placeholder="Select course" />
                         </SelectTrigger>
 
@@ -381,9 +388,9 @@ export default function ContactUsPage({ scriptUrl, linkType }: ContactUsPageProp
 
                     <Field>
 
-                      <FieldLabel>Message</FieldLabel>
+                      <FieldLabel htmlFor="lead-message">Message</FieldLabel>
 
-                      <Textarea {...field} rows={3} />
+                      <Textarea {...field} id="lead-message" rows={3} />
 
                     </Field>
 

@@ -33,7 +33,7 @@
       "Postman",
       "Vercel / Render / AWS basics"
     ],
-    "certification": "World Blazing Full Stack Web Developement With AI Certification",
+    "certification": "World Blazing Programming Institute Full Stack Web Development With AI Certification",
     "jobRoles": [
       "Full Stack Web Developer",
       "Frontend Developer (React)",
@@ -59,9 +59,77 @@
         "title": "Databases & Deployment (MongoDB / SQL, Git, Cloud)"
       }
     ],
-    "salary": "₹5–12 LPA",
+    "salary": "₹3 – ₹6.5 LPA",
     "role": "Full Stack Developer",
-    "outcome": "Build & deploy real web apps"
+    "outcome": "Build & deploy real web apps",
+    "intro": [
+      "This full stack web development course teaches you to build a complete web application on your own, from the page a user sees to the server and database behind it. Over six months you move from HTML and CSS to React on the frontend and Node.js with Express on the backend, then learn to add AI features such as chatbots using OpenAI APIs.",
+      "Companies hiring junior developers today rarely want someone who knows only one layer. A fresher who can build a React screen, write the REST API it calls, store data in MongoDB or PostgreSQL and deploy the result is easier to put on a real project. That is the gap this course is designed to close. Product companies and service firms around Kharadi, Magarpatta and Hinjewadi regularly advertise React and Node.js openings, and many small startups need one person who can handle both sides.",
+      "Classes run in our Hadapsar classroom, where you write code on your own machine while the trainer reviews it alongside you. Each module ends with something working: a responsive layout, a JavaScript app that calls a live API, a login system using JWT. You use Git and GitHub from early on, so by the end your commit history itself shows how you work.",
+      "The final stage is a capstone project, an end-to-end application that you plan, build and deploy on Vercel, Render or AWS. That project, plus two or three smaller ones, becomes the portfolio you show in interviews. Typical fresher packages range from ₹3.0 LPA to ₹6.5 LPA depending on skills and company. Call or WhatsApp the institute for current fees and batch timings."
+    ],
+    "learningOutcomes": [
+      "Build responsive pages with semantic HTML, CSS Flexbox and Grid that work on mobile and desktop",
+      "Write modern JavaScript (ES6+), manipulate the DOM and fetch data from REST APIs",
+      "Create React applications with reusable components, routing, form handling and state management",
+      "Design and build REST APIs with Node.js and Express, and test them in Postman",
+      "Model and query data in MongoDB or PostgreSQL and connect it to your backend",
+      "Add JWT-based login, input validation and basic security practices to an app",
+      "Integrate OpenAI APIs to add features like a chatbot or text generation to a web app",
+      "Use Git and GitHub for version control and deploy live apps on Vercel, Render or AWS"
+    ],
+    "projects": [
+      {
+        "title": "Job Board with Employer and Candidate Logins",
+        "description": "A React and Node.js app where employers post openings and candidates apply, with JWT authentication and role-based access. Data is stored in MongoDB and the app is deployed on Render."
+      },
+      {
+        "title": "AI-Powered Support Chatbot",
+        "description": "A chat widget built in React that sends questions to an Express backend, which calls the OpenAI API and keeps conversation history in the database."
+      },
+      {
+        "title": "Expense Tracker Dashboard",
+        "description": "A PostgreSQL-backed app for adding, filtering and charting monthly expenses, with a REST API documented and tested in Postman."
+      },
+      {
+        "title": "Restaurant Ordering Website",
+        "description": "A responsive menu and cart built with React, connected to an order API, and deployed on Vercel with code managed on GitHub."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I join the full stack course if I am not from an IT or engineering background?",
+        "answer": "Yes. The course starts from HTML and basic programming logic, so commerce, science and arts graduates can join. What matters more than your degree is regular practice. Students from non-IT backgrounds usually need to spend extra time coding at home during the JavaScript module, and the trainer helps with doubts in class."
+      },
+      {
+        "question": "Do I need to know any programming before starting?",
+        "answer": "No prior programming is required. You should be comfortable using a computer and typing. If you have done a little C, Python or HTML in college it helps, but the first weeks cover web basics and JavaScript fundamentals step by step before moving on to React and Node.js."
+      },
+      {
+        "question": "How is this different from the MERN stack or Java full stack course?",
+        "answer": "This course covers React and Node.js with a choice of MongoDB or PostgreSQL, and adds AI integration with OpenAI APIs. The MERN course stays focused on MongoDB, Express, React and Node. The Java full stack course uses Java and Spring Boot on the backend, which suits people targeting large service companies that run Java projects."
+      },
+      {
+        "question": "What jobs can I apply for after completing this course?",
+        "answer": "Common entry roles are Full Stack Web Developer, Frontend Developer (React), Backend Developer (Node.js) and Junior Software Engineer. Typical fresher packages range from ₹3.0 LPA to ₹6.5 LPA depending on skills and company. Your portfolio of deployed projects and your GitHub profile carry a lot of weight in these interviews."
+      },
+      {
+        "question": "Are classes held offline in Hadapsar?",
+        "answer": "Yes. Classroom batches are held at our institute at Aru Palace Building, Malwadi Road, Hadapsar Gaon, Pune 411028. Online mode is also available. Offline classes suit learners who want the trainer to look at their screen and fix errors on the spot. Call or WhatsApp the institute for current fees and batch timings."
+      },
+      {
+        "question": "How do I book a free demo class?",
+        "answer": "Use the Book Demo page on this website, or call or WhatsApp the institute, and share your name and preferred time. The demo lets you see how a class runs, meet the trainer and ask about the syllabus, timings and EMI options before you decide to enrol."
+      }
+    ],
+    "relatedCourses": [
+      "mern-stack-web-development-course-in-hadapsar-pune",
+      "java-full-stack-web-development-course-in-hadapsar-pune",
+      "python-classes-in-hadapsar-pune"
+    ],
+    "relatedPosts": [
+      "full-stack-developer-career-2025"
+    ]
   },
   {
     "slug": "python-classes-in-hadapsar-pune",
@@ -90,7 +158,7 @@
       "Pip & Virtualenv",
       "Jupyter Notebook (for practice)"
     ],
-    "certification": "World Blazing Python Programming Certification",
+    "certification": "World Blazing Programming Institute Python Programming Certification",
     "jobRoles": [
       "Python Developer (Entry level)",
       "Automation / Scripting Developer",
@@ -116,8 +184,75 @@
       }
     ],
     "role": "Python Developer / Automation Engineer",
-    "salary": "₹2.5 – ₹5.5 LPA",
-    "outcome": "Write clean Python code for automation, backend & data basics"
+    "salary": "₹2.5 – ₹5 LPA",
+    "outcome": "Write clean Python code for automation, backend & data basics",
+    "intro": [
+      "Python is usually the best first programming language for a beginner, and these three-month classes take you from installing Python to writing your own automation scripts and small applications. The syntax reads close to plain English, so you spend your energy on learning how to think through a problem rather than fighting brackets and semicolons.",
+      "The language is also widely used in industry. Data science, machine learning, backend APIs, test automation and everyday office scripting all lean on Python, which means one solid foundation opens several paths later. Many learners take this course first and then move into data analytics, data science or backend work once the basics feel natural.",
+      "In the classroom, every concept is followed by practice on your own laptop. You start with variables, loops and functions, then work with lists, dictionaries and sets, handle files and errors properly, and learn object-oriented programming with classes. Later sessions cover packages, virtual environments with pip, and reading CSV, Excel and JSON data or calling a web API. You use VS Code or PyCharm for projects and Jupyter Notebook for quick experiments.",
+      "The course ends with mini projects such as automation scripts and console apps that you can put on GitHub. Python-based fresher roles generally start from ₹2.5 LPA to ₹5 LPA. The institute is in Hadapsar, a short ride from Magarpatta and Kharadi, and online mode is also offered. Call or WhatsApp the institute for current fees and batch timings."
+    ],
+    "learningOutcomes": [
+      "Set up Python, VS Code or PyCharm and virtual environments, and install packages with pip",
+      "Write programs using variables, conditions, loops and reusable functions",
+      "Choose and use lists, tuples, sets and dictionaries to organise data",
+      "Read and write files and handle errors with try and except so programs do not crash",
+      "Model real-world problems with classes, objects, inheritance and methods",
+      "Process CSV, Excel and JSON files and fetch data from web APIs",
+      "Automate repetitive tasks such as renaming files or generating reports with scripts"
+    ],
+    "projects": [
+      {
+        "title": "Bulk File Organiser",
+        "description": "A script that scans a downloads folder and sorts files into subfolders by type and date, with error handling and a log file."
+      },
+      {
+        "title": "Student Marks Report Generator",
+        "description": "Reads marks from an Excel or CSV sheet, calculates totals and grades, and writes a clean summary report back to a new file."
+      },
+      {
+        "title": "Weather Lookup Console App",
+        "description": "Calls a public weather API, parses the JSON response and shows a formatted forecast for any city the user types."
+      },
+      {
+        "title": "Library Management System",
+        "description": "An object-oriented console app with classes for books, members and loans, saving its data to a JSON file between runs."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a non-IT graduate learn Python?",
+        "answer": "Yes. Python is one of the friendliest languages for people with no coding background, which is why B.Com, B.Sc and BA graduates often start here. The course begins with installation and basic logic. Regular practice at home of about an hour a day makes a clear difference to how quickly you progress."
+      },
+      {
+        "question": "What do I need to know before joining Python classes?",
+        "answer": "Nothing beyond basic computer use. You do not need maths beyond school level for this course. Bring a laptop if you have one, so you can practise in class and at home on the same setup. The trainer helps you install Python and an editor in the first session."
+      },
+      {
+        "question": "Should I take Python classes or go straight to data science?",
+        "answer": "If you have never coded, start with Python. The data science course assumes you can already write Python comfortably and focuses on libraries, statistics and machine learning. This Python course builds that base, so you can move into data science, data analytics or backend development without struggling with the language itself."
+      },
+      {
+        "question": "What jobs can Python skills lead to?",
+        "answer": "Entry options include Python Developer, Automation or Scripting Developer and Support Engineer with Python skills. Python-based fresher roles generally start from ₹2.5 LPA to ₹5 LPA. Many learners use it as a stepping stone and add data science, testing automation or backend frameworks to widen their options."
+      },
+      {
+        "question": "Are Python classes available offline in Hadapsar?",
+        "answer": "Yes. Offline batches run at the institute on Malwadi Road, Hadapsar Gaon, Pune 411028, and online mode is also available. Classroom learning helps beginners because the trainer can see your screen and correct mistakes immediately. Call or WhatsApp the institute for current fees and batch timings."
+      },
+      {
+        "question": "How can I attend a free Python demo class?",
+        "answer": "Book through the Book Demo page on this site, or call or WhatsApp the institute with your name and a convenient time. In the demo you can try a short hands-on session, see the syllabus and ask about batch options before paying anything."
+      }
+    ],
+    "relatedCourses": [
+      "data-science-course-in-hadapsar-pune",
+      "data-analytics-course-in-hadapsar-pune",
+      "programming-classes-in-hadapsar-pune"
+    ],
+    "relatedPosts": [
+      "python-classes-hadapsar-pune"
+    ]
   },
   {
     "slug": "software-testing-course-in-hadapsar-pune",
@@ -147,7 +282,7 @@
       "Selenium (Basic)",
       "Postman"
     ],
-    "certification": "World Blazing Software Testing (Manual + Automation) Certification",
+    "certification": "World Blazing Programming Institute Software Testing (Manual + Automation) Certification",
     "jobRoles": [
       "Manual Test Engineer",
       "Quality Assurance (QA) Engineer",
@@ -172,9 +307,72 @@
         "title": "Automation Basics with Selenium"
       }
     ],
-    "role": "Python Developer / Automation Engineer",
-    "salary": "₹3.5 – ₹8.5 LPA",
-    "outcome": "Write clean Python code for automation, backend & data basics"
+    "role": "QA / Software Test Engineer",
+    "salary": "₹2.2 – ₹4.5 LPA",
+    "outcome": "Test applications, report bugs & start automation testing",
+    "intro": [
+      "Software testing is one of the most practical ways to enter IT without being a strong programmer, and this four-month course covers both manual testing and the basics of automation. You learn how testers find, record and track defects before software reaches users, and how teams decide whether a release is ready.",
+      "Every product that ships needs QA, so testing roles exist across service companies, product firms and startups. The work rewards people who are careful, curious and good at describing problems clearly. That is why many non-IT graduates choose testing as their first step into the industry, and some later move into automation or business analysis.",
+      "The course follows the way testing is done on real projects. You start with SDLC and STLC, test levels and test types, then learn to analyse requirements, write a test plan and design test cases and scenarios. You log defects in JIRA or a similar tool, follow a bug through its life cycle, and practise functional, regression, smoke and sanity testing on sample applications.",
+      "The second half introduces automation with Selenium basics and API testing with Postman, so you understand how manual checks are turned into repeatable scripts. The last module covers interview preparation, real-time scenarios and test documentation. Fresher testing roles usually fall in the ₹2.2 LPA to ₹4.5 LPA range. Classes run at our Hadapsar institute and online. Call or WhatsApp the institute for current fees and batch timings."
+    ],
+    "learningOutcomes": [
+      "Explain SDLC, STLC, test levels and test types and where testing fits in a project",
+      "Analyse requirements and prepare a test plan for a feature or application",
+      "Write clear test cases and test scenarios, and maintain them in Excel or a test management tool",
+      "Report defects with steps, evidence and severity, and track them through the bug life cycle in JIRA",
+      "Carry out functional, regression, smoke and sanity testing on a web application",
+      "Write basic Selenium scripts to automate repetitive browser checks",
+      "Test REST APIs in Postman by checking status codes, responses and error handling"
+    ],
+    "projects": [
+      {
+        "title": "E-commerce Checkout Test Suite",
+        "description": "A complete set of test scenarios and test cases for a sample shopping site's cart and checkout flow, with defects logged in JIRA and a summary report."
+      },
+      {
+        "title": "Regression Pack for a Login Module",
+        "description": "A documented regression and smoke checklist for sign-up, login and password reset, with a few checks automated using Selenium."
+      },
+      {
+        "title": "API Test Collection",
+        "description": "A Postman collection that tests a public REST API for valid and invalid inputs, with expected results recorded for each request."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is software testing a good choice for non-IT graduates?",
+        "answer": "Yes, testing is one of the more accessible routes into IT. Manual testing depends on logical thinking, attention to detail and clear writing more than heavy coding. Graduates from commerce, science and arts streams join this course regularly. You will need some light scripting later for Selenium, which is taught from the basics."
+      },
+      {
+        "question": "Do I need coding knowledge to learn testing?",
+        "answer": "Not for the manual testing part, which is most of the course. The automation module introduces Selenium basics, and the trainer explains the code needed. If you want to become a full-time automation tester later, adding Java or Python practice after this course will help."
+      },
+      {
+        "question": "How is this course different from a full stack or Python course?",
+        "answer": "Full stack and Python courses train you to build software. This course trains you to check that software works as expected, using test cases, bug tracking, Selenium and Postman. If you enjoy finding problems more than writing large amounts of code, testing is usually a better fit."
+      },
+      {
+        "question": "What roles can I apply for after the testing course?",
+        "answer": "Typical entry roles are Manual Test Engineer, QA Engineer, Test Analyst and, after further practice, Junior Automation Tester. Fresher testing roles usually fall in the ₹2.2 LPA to ₹4.5 LPA range. Being able to show sample test cases and bug reports in interviews makes a real difference."
+      },
+      {
+        "question": "Can I attend testing classes offline in Hadapsar?",
+        "answer": "Yes. Offline classes run at Aru Palace Building, Malwadi Road, Hadapsar Gaon, Pune 411028, and an online option is available too. In the classroom you practise on sample applications with the trainer reviewing your test cases and bug reports. Call or WhatsApp the institute for current fees and batch timings."
+      },
+      {
+        "question": "How do I book the free demo for software testing?",
+        "answer": "Fill in the form on the Book Demo page, or call or WhatsApp the institute with your name and preferred slot. The demo gives you a feel for how test cases are written in class, and you can ask about the syllabus and EMI options."
+      }
+    ],
+    "relatedCourses": [
+      "python-classes-in-hadapsar-pune",
+      "java-full-stack-web-development-course-in-hadapsar-pune",
+      "full-stack-web-development-course-in-hadapsar-pune"
+    ],
+    "relatedPosts": [
+      "best-it-courses-hadapsar-pune"
+    ]
   },
   {
     "slug": "digital-marketing-course-in-hadapsar-pune",
@@ -204,7 +402,7 @@
       "Google Analytics",
       "SEO tools (Search Console, basic keyword tools)"
     ],
-    "certification": "World Blazing Digital Marketing Certification",
+    "certification": "World Blazing Programming Institute Digital Marketing Certification",
     "jobRoles": [
       "Digital Marketing Executive",
       "Social Media Marketer",
@@ -229,9 +427,77 @@
         "title": "Analytics & Performance Tracking"
       }
     ],
-    "role": "QA / Software Test Engineer",
-    "salary": "₹3 – ₹8 LPA",
-    "outcome": "Test applications, report bugs & start automation testing"
+    "role": "Digital Marketing Executive / SEO Analyst",
+    "salary": "₹2.2 – ₹4.5 LPA",
+    "outcome": "Plan, run & measure SEO, social media and Google Ads campaigns",
+    "intro": [
+      "This digital marketing course teaches you to bring customers to a business online through SEO, paid ads, social media and email, and to prove what worked using analytics. It runs for three to four months and suits students, job seekers and business owners who want practical campaign skills rather than theory alone.",
+      "Almost every business now spends part of its budget online, from local clinics and coaching classes to large brands. They need people who can plan content, run Google and Meta ad campaigns, improve search rankings and read the numbers afterwards. Agencies hire for these skills, and so do in-house marketing teams, which makes this one of the few career paths that is open to graduates of any stream.",
+      "The course moves from marketing basics and how websites and landing pages convert visitors, to on-page and off-page SEO using Google Search Console and keyword tools. You then set up Google Ads for Search, Display and YouTube, run Facebook and Instagram ads with audience targeting through Meta Business Suite, and plan social media content. Email marketing, lead nurturing, influencer campaigns and brand building are covered as well.",
+      "Google Analytics and campaign tracking tie everything together, so you can show cost per lead and which channel performed. The final module is portfolio building, where you run and document campaigns you can present in interviews. Digital marketing freshers typically earn between ₹2.2 LPA and ₹4.5 LPA. Classes are held in Hadapsar and online. Call or WhatsApp the institute for current fees and batch timings."
+    ],
+    "learningOutcomes": [
+      "Do keyword research and apply on-page and off-page SEO, and monitor results in Google Search Console",
+      "Plan and set up Google Ads campaigns for Search, Display and YouTube",
+      "Run Facebook and Instagram ad campaigns with audience targeting in Meta Business Suite",
+      "Build a social media content calendar suited to a brand and its audience",
+      "Assess landing pages for conversions and suggest improvements",
+      "Set up Google Analytics, track campaigns with UTM links and report on leads and cost",
+      "Create simple email sequences for lead nurturing",
+      "Document campaigns into a portfolio you can present to employers or clients"
+    ],
+    "projects": [
+      {
+        "title": "Local Business SEO Audit",
+        "description": "An audit of a small local business website covering keywords, on-page issues and Search Console data, with a prioritised fix list."
+      },
+      {
+        "title": "Lead Generation Campaign on Meta",
+        "description": "A Facebook and Instagram campaign plan for a coaching class or clinic, with audience targeting, ad creatives and a tracking setup."
+      },
+      {
+        "title": "Google Search Ads Plan",
+        "description": "A Search campaign structure with ad groups, keywords, ad copy and negative keywords for a service business, plus a sample performance report."
+      },
+      {
+        "title": "30-Day Social Media Calendar",
+        "description": "A month of planned posts for a brand, with content themes, captions and the metrics used to judge what worked."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I learn digital marketing if I am from a non-IT or non-marketing background?",
+        "answer": "Yes. No coding or marketing degree is needed. Graduates from commerce, arts, science and engineering all join, along with business owners. What helps most is an interest in how people respond to content and ads, and comfort with basic numbers when reading campaign reports."
+      },
+      {
+        "question": "Are there any prerequisites for the digital marketing course?",
+        "answer": "You only need basic computer and internet skills and a working email account to create Google and Meta business accounts. Writing reasonably well in English helps for ad copy and content. Everything else, including SEO tools and Google Analytics, is taught from the start."
+      },
+      {
+        "question": "How is this different from the data analytics course?",
+        "answer": "Digital marketing focuses on getting traffic and leads through SEO, ads and social media, and uses analytics to measure campaigns. The data analytics course goes deeper into Excel, SQL and dashboards for business data of any kind. Marketers who enjoy the reporting side sometimes take both."
+      },
+      {
+        "question": "What job roles can I get after this course?",
+        "answer": "Common roles include Digital Marketing Executive, Social Media Marketer, SEO Executive and Junior PPC or Performance Marketing Executive. Digital marketing freshers typically earn between ₹2.2 LPA and ₹4.5 LPA. Freelancing for local businesses is another option once you have a few documented campaigns."
+      },
+      {
+        "question": "Do you offer offline digital marketing classes in Hadapsar?",
+        "answer": "Yes. Classroom batches run at our institute on Malwadi Road, Hadapsar Gaon, Pune 411028, with online mode also available. Working inside real ad and analytics dashboards with the trainer nearby makes it easier to learn. Call or WhatsApp the institute for current fees and batch timings."
+      },
+      {
+        "question": "How do I book a free digital marketing demo class?",
+        "answer": "Go to the Book Demo page and submit your details, or call or WhatsApp the institute directly. During the demo you can see how a campaign is set up in class and ask about the syllabus, batch options and instalments."
+      }
+    ],
+    "relatedCourses": [
+      "data-analytics-course-in-hadapsar-pune",
+      "excel-basic-to-advanced-course-in-hadapsar-pune",
+      "full-stack-web-development-course-in-hadapsar-pune"
+    ],
+    "relatedPosts": [
+      "digital-marketing-career-india"
+    ]
   },
   {
     "slug": "data-science-course-in-hadapsar-pune",
@@ -262,7 +528,7 @@
       "Matplotlib / Seaborn",
       "Scikit-learn"
     ],
-    "certification": "World Blazing Data Science Certification",
+    "certification": "World Blazing Programming Institute Data Science Certification",
     "jobRoles": [
       "Junior Data Scientist",
       "Data Analyst (with ML exposure)",
@@ -287,8 +553,76 @@
       }
     ],
     "role": "Junior Data Scientist",
-    "salary": "₹4 – ₹10 LPA",
-    "outcome": "Analyze data, build ML models & solve business problems"
+    "salary": "₹3.5 – ₹7 LPA",
+    "outcome": "Analyze data, build ML models & solve business problems",
+    "intro": [
+      "This data science course teaches you to clean data, find patterns in it and build machine learning models in Python, with a portfolio of projects at the end. It runs over six months as classroom training at our Hadapsar centre, with an online option for those who cannot travel.",
+      "Data science jobs ask for more than knowing a few algorithms. Recruiters want people who can take a messy CSV file, ask the right business question, test a hypothesis and explain why a model's prediction can be trusted. That is why the course spends real time on statistics and exploratory data analysis before it reaches Scikit-learn, instead of jumping straight to model code.",
+      "Classes follow a build-as-you-learn pattern in Jupyter Notebook. You start with Python basics and NumPy, move to Pandas for cleaning and Matplotlib or Seaborn for charts, then cover distributions and hypothesis testing. The second half covers regression, classification and clustering, how to judge a model with the right metrics, and guided projects such as prediction and recommendation systems. Doubts are cleared in class with the trainer beside you, which helps a lot when the maths feels unfamiliar.",
+      "Companies in Pune's IT parks at Kharadi, Magarpatta and Hinjewadi hire analysts and junior data scientists, and entry-level roles can range from ₹3.5 LPA to ₹7 LPA depending on skills and projects. The course is aimed at engineering, BSc and BCA graduates who enjoy maths, and at working professionals moving into data. If you have never written code, our Python classes are a sensible first step."
+    ],
+    "learningOutcomes": [
+      "Write clean Python code in Jupyter Notebook to load, explore and transform datasets",
+      "Clean and reshape real data with Pandas and NumPy, handling missing values, duplicates and wrong data types",
+      "Create clear charts with Matplotlib and Seaborn to explain trends and outliers",
+      "Apply statistics such as distributions, sampling and hypothesis testing to back up conclusions",
+      "Carry out a structured exploratory data analysis (EDA) before choosing a model",
+      "Train regression, classification and clustering models with Scikit-learn",
+      "Evaluate models with accuracy, precision, recall, RMSE and cross-validation, and spot overfitting",
+      "Present a finished project on GitHub with a notebook and a written summary of findings"
+    ],
+    "projects": [
+      {
+        "title": "House Price Prediction for Pune Localities",
+        "description": "Clean a property listings dataset, engineer features such as area and amenities, and compare linear regression with tree-based models using RMSE."
+      },
+      {
+        "title": "Customer Churn Classifier",
+        "description": "Predict which telecom or subscription customers are likely to leave using classification models, and explain the main drivers of churn with charts."
+      },
+      {
+        "title": "Customer Segmentation with Clustering",
+        "description": "Group retail customers by purchase behaviour using K-Means, then describe each segment in plain business terms."
+      },
+      {
+        "title": "Movie or Product Recommendation System",
+        "description": "Build a simple content-based or collaborative-filtering recommender in Python and show sample recommendations for different users."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a non-IT graduate join the data science course?",
+        "answer": "Yes, if you are comfortable with school-level maths and willing to practise coding daily. BCom, BSc and other graduates have a real chance, but the course moves into statistics and machine learning fairly quickly. If you have never programmed, we suggest starting with our Python classes or the data analytics course first. Attend the free demo and the trainer can tell you which route suits you."
+      },
+      {
+        "question": "What should I know before starting?",
+        "answer": "Basic Python helps most: variables, loops, lists and functions. You should also be comfortable with percentages, averages and reading graphs. You do not need advanced calculus. The course revises Python basics in the first module, but students who arrive with some practice find the machine learning part much easier to follow."
+      },
+      {
+        "question": "How is data science different from data analytics?",
+        "answer": "Data analytics explains what happened, using Excel, SQL and dashboards in Power BI or Tableau. Data science goes further: it uses Python, statistics and machine learning to predict what is likely to happen. Analytics is easier for non-coders and quicker to finish. Data science takes longer and needs more maths, but it opens roles that involve building models."
+      },
+      {
+        "question": "Which jobs can I apply for after this course?",
+        "answer": "Typical entry roles are Junior Data Scientist, Data Analyst with machine learning exposure, and tech-oriented Business Analyst. Entry-level offers can range from ₹3.5 LPA to ₹7 LPA depending on skills and projects. Your project portfolio and how well you explain your work in interviews matter more than the certificate alone."
+      },
+      {
+        "question": "Are classes held offline in Hadapsar?",
+        "answer": "Yes. Classes run in our classroom at Aru Palace Building, Malwadi Road, Hadapsar Gaon, Pune, and an online option is also available. Classroom batches let you code in front of the trainer and clear doubts on the spot. Call or WhatsApp the institute for current fees and batch timings."
+      },
+      {
+        "question": "How do I book a free demo class?",
+        "answer": "Use the Book Demo page on this website, or call or WhatsApp the institute. Tell us your education and whether you have coded before, and we will fix a demo slot. The demo gives you a feel for how Python and statistics are taught, and you can ask about fees, EMI options and batch timings in person."
+      }
+    ],
+    "relatedCourses": [
+      "data-analytics-course-in-hadapsar-pune",
+      "python-classes-in-hadapsar-pune",
+      "excel-basic-to-advanced-course-in-hadapsar-pune"
+    ],
+    "relatedPosts": [
+      "is-data-analytics-compulsory-for-data-science"
+    ]
   },
   {
     "slug": "data-analytics-course-in-hadapsar-pune",
@@ -315,7 +649,7 @@
       "Power BI / Tableau (basic)",
       "Google Sheets"
     ],
-    "certification": "World Blazing Data Analytics Certification",
+    "certification": "World Blazing Programming Institute Data Analytics Certification",
     "jobRoles": [
       "Data Analyst",
       "Business Intelligence (BI) Analyst",
@@ -339,9 +673,77 @@
         "title": "Dashboards & BI Tools"
       }
     ],
-    "role": "Junior Data Scientist",
-    "salary": "₹4 – ₹8 LPA",
-    "outcome": "Analyze data, build ML models & solve business problems"
+    "role": "Data Analyst / MIS Analyst",
+    "salary": "₹3 – ₹5.5 LPA",
+    "outcome": "Clean data, write SQL & build dashboards that answer business questions",
+    "intro": [
+      "This data analytics course prepares you for data analyst and reporting jobs using Excel, SQL and Power BI or Tableau, and you do not need a coding background to join. It runs for four to five months, with classroom batches in Hadapsar and an online option.",
+      "Almost every company has more data than people who can make sense of it. Sales teams, HR departments, finance offices and operations managers all need someone who can pull the right numbers, clean them and turn them into a report or dashboard that leads to a decision. That is the work of a data analyst, and it suits graduates from commerce, science, arts and engineering alike.",
+      "The course starts where most offices already work: advanced Excel, including lookups, pivot tables and data cleaning. Then you learn SQL on MySQL or PostgreSQL to extract and join data from real tables, followed by Power BI and Tableau basics for building dashboards. The final part covers KPI design, business case studies and data storytelling, which means presenting findings so a manager understands them in two minutes. Every module ends with hands-on practice on real datasets rather than slides.",
+      "Analyst roles are open across Pune, from IT and services firms in Kharadi and Magarpatta to banks, logistics and e-commerce companies. Data analyst fresher roles generally fall in the ₹3 LPA to ₹5.5 LPA range. Working professionals who already handle reports in Excel often find this course the quickest way to move into a data-focused role."
+    ],
+    "learningOutcomes": [
+      "Use advanced Excel functions, pivot tables and charts to analyse and summarise business data",
+      "Write SQL queries with filters, GROUP BY, joins and subqueries in MySQL or PostgreSQL",
+      "Clean and prepare raw data by fixing duplicates, blanks, inconsistent formats and outliers",
+      "Build interactive dashboards in Power BI or Tableau with filters and drill-downs",
+      "Define meaningful KPIs and design reports that match what a business team needs",
+      "Present findings as a short data story with clear charts and recommendations",
+      "Share and collaborate on reports using Google Sheets"
+    ],
+    "projects": [
+      {
+        "title": "Retail Sales Dashboard",
+        "description": "Combine monthly sales data in SQL and build a Power BI dashboard showing revenue by region, product and month, with KPI cards for targets."
+      },
+      {
+        "title": "HR Attrition Analysis",
+        "description": "Analyse an employee dataset in Excel and SQL to find which departments and tenure groups lose the most staff, and present the reasons in a short report."
+      },
+      {
+        "title": "E-commerce Order and Delivery Report",
+        "description": "Write SQL joins across orders, customers and shipments to measure delivery delays and build a Tableau view for an operations manager."
+      },
+      {
+        "title": "Personal Finance Tracker in Google Sheets",
+        "description": "Design a shared expense tracker with categories, monthly summaries and charts that updates automatically as new entries are added."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I join the data analytics course without a computer science background?",
+        "answer": "Yes. This course is designed for students from any degree who are comfortable with numbers, including BCom, BA, BSc and BBA graduates. You do not need prior coding knowledge. SQL is taught from scratch, and Excel is where everyone starts. What matters most is regular practice and curiosity about what the numbers mean."
+      },
+      {
+        "question": "Do I need to know Excel before joining?",
+        "answer": "Basic familiarity with opening a sheet and typing simple formulas is enough. The course covers advanced Excel, such as lookups, pivot tables and data cleaning, in the first module. If you have never used Excel at all, our Excel basic to advanced course is a gentler starting point, and you can move to analytics after that."
+      },
+      {
+        "question": "What is the difference between data analytics and data science?",
+        "answer": "Data analytics focuses on understanding past and current performance using Excel, SQL and dashboards. Data science adds Python programming, statistics and machine learning to make predictions. Analytics is shorter, needs no coding background and leads to analyst and BI roles. Many students start with analytics and move to data science later if they enjoy the work."
+      },
+      {
+        "question": "What jobs can I get after completing this course?",
+        "answer": "Common entry roles include Data Analyst, Business Intelligence (BI) Analyst and Reporting Analyst. Data analyst fresher roles generally fall in the ₹3 LPA to ₹5.5 LPA range, depending on your skills, projects and the company. A portfolio with two or three dashboards and SQL case studies makes a noticeable difference in interviews."
+      },
+      {
+        "question": "Are offline classes available in Hadapsar?",
+        "answer": "Yes. Classroom sessions are held at our institute on Malwadi Road, Hadapsar Gaon, Pune, which is convenient for students from Hadapsar, Magarpatta, Kharadi and nearby areas. An online option is also available. Call or WhatsApp the institute for current fees and batch timings."
+      },
+      {
+        "question": "How can I attend a free demo class?",
+        "answer": "Book through the Book Demo page on this website, or call or WhatsApp the institute to pick a convenient slot. In the demo you will see how Excel and SQL are taught in class, meet the trainer and ask about the syllabus, EMI options and batch timings before you decide."
+      }
+    ],
+    "relatedCourses": [
+      "excel-basic-to-advanced-course-in-hadapsar-pune",
+      "data-science-course-in-hadapsar-pune",
+      "python-classes-in-hadapsar-pune"
+    ],
+    "relatedPosts": [
+      "data-analyst-career-india",
+      "data-analytics-roadmap-2025"
+    ]
   },
   {
     "slug": "java-full-stack-web-development-course-in-hadapsar-pune",
@@ -372,7 +774,7 @@
       "React (frontend)",
       "Git & GitHub"
     ],
-    "certification": "World Blazing Java Full Stack Developer Certification",
+    "certification": "World Blazing Programming Institute Java Full Stack Developer Certification",
     "jobRoles": [
       "Java Full Stack Developer",
       "Java Backend Developer",
@@ -397,8 +799,75 @@
       }
     ],
     "role": "Java Full Stack Developer",
-    "salary": "₹4 – ₹8 LPA",
-    "outcome": "Build enterprise-grade full stack Java applications"
+    "salary": "₹3.5 – ₹7 LPA",
+    "outcome": "Build enterprise-grade full stack Java applications",
+    "intro": [
+      "This Java full stack course teaches you to build complete web applications with Core Java, Spring Boot and MySQL on the backend and React on the frontend. It runs for six to seven months as classroom training in Hadapsar, with an online option, and ends with a full stack capstone project.",
+      "Java remains one of the most widely used languages in large companies. Banks, insurance firms, telecom providers and IT services companies run business systems on Java, and many of them are building new services with Spring Boot. This keeps steady demand for developers who understand both the backend logic and how a modern frontend talks to it.",
+      "The course is built in layers. You begin with Core Java: object-oriented programming, collections and exception handling, because interviewers test these thoroughly. Next comes JDBC, then Spring Boot for REST APIs and JPA or Hibernate for database work. After that you secure your APIs with authentication and JWT, build a React frontend, connect the two, and learn deployment basics. You write code in IntelliJ IDEA or Eclipse and keep your work on Git and GitHub from the first month.",
+      "Pune has a large base of Java-heavy employers across Hinjewadi, Kharadi and Magarpatta, and Hadapsar students can reach the eastern IT parks easily. Java full stack fresher roles often start in the ₹3.5 LPA to ₹7 LPA range. The course suits students who already understand basic programming and want enterprise development jobs."
+    ],
+    "learningOutcomes": [
+      "Write object-oriented Core Java programs using classes, interfaces, collections and exception handling",
+      "Connect Java applications to MySQL or PostgreSQL using JDBC",
+      "Build REST APIs with Spring Boot following a layered controller-service-repository structure",
+      "Map database tables to Java entities and run queries with JPA and Hibernate",
+      "Secure APIs with login, role-based access and JWT tokens",
+      "Build a React frontend that calls your Spring Boot APIs and handles forms and errors",
+      "Use Git and GitHub for version control and deploy a Java application to a server"
+    ],
+    "projects": [
+      {
+        "title": "Employee Management System",
+        "description": "A Spring Boot and MySQL application with REST APIs for adding, updating and searching employees, and a React admin screen with role-based login."
+      },
+      {
+        "title": "Online Bookstore",
+        "description": "A full stack app with a product catalogue, cart and order history, using JPA and Hibernate for data and JWT for customer login."
+      },
+      {
+        "title": "Library Issue and Return Tracker",
+        "description": "A Core Java and JDBC project that records book issues, returns and fines, later upgraded to a Spring Boot API with a React frontend."
+      },
+      {
+        "title": "Clinic Appointment Booking Portal",
+        "description": "Patients book slots and doctors manage schedules, built as a capstone with Spring Boot, React and a deployed MySQL database."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can non-IT graduates learn Java full stack development?",
+        "answer": "Yes, but it needs steady effort because Java is stricter than many languages. BCom, BSc and other graduates can succeed if they practise daily. If you have never written code, start with our programming classes to learn logic building and basic syntax, then join this course. The trainer can assess your level in the free demo."
+      },
+      {
+        "question": "What are the prerequisites for this course?",
+        "answer": "You should understand basic programming ideas such as variables, conditions, loops and functions in any language. Basic HTML and CSS knowledge helps when you reach the React section. Core Java is taught from the start, so prior Java experience is not required, though students who know it can move faster."
+      },
+      {
+        "question": "Java full stack, MERN or MEAN: which should I choose?",
+        "answer": "Java full stack uses Java and Spring Boot on the backend and is popular in banks, insurance and large IT services firms. MERN and MEAN use JavaScript everywhere, with Node.js on the backend and React or Angular on the frontend, and are common in startups and product companies. If you want enterprise roles and strong typing, choose Java."
+      },
+      {
+        "question": "Which job roles can I target after this course?",
+        "answer": "Common roles are Java Full Stack Developer, Java Backend Developer and Software Engineer (Java). Java full stack fresher roles often start in the ₹3.5 LPA to ₹7 LPA range, depending on your skills and interview performance. Strong Core Java fundamentals and a deployed capstone project help a lot in technical rounds."
+      },
+      {
+        "question": "Are classes conducted offline in Hadapsar?",
+        "answer": "Yes. Classroom batches run at our institute in Aru Palace Building, Malwadi Road, Hadapsar Gaon, Pune, and an online option is available. In class you code alongside the trainer, which helps when debugging Spring Boot configuration or database errors. Call or WhatsApp the institute for current fees and batch timings."
+      },
+      {
+        "question": "How do I book a free demo for the Java full stack course?",
+        "answer": "Go to the Book Demo page on this website, or call or WhatsApp the institute to choose a time. The demo shows you how Core Java and Spring Boot are taught, and you can discuss your background, the syllabus, EMI options and upcoming batches with the team."
+      }
+    ],
+    "relatedCourses": [
+      "full-stack-web-development-course-in-hadapsar-pune",
+      "mern-stack-web-development-course-in-hadapsar-pune",
+      "programming-classes-in-hadapsar-pune"
+    ],
+    "relatedPosts": [
+      "full-stack-developer-career-2025"
+    ]
   },
   {
     "slug": "mern-stack-web-development-course-in-hadapsar-pune",
@@ -431,7 +900,7 @@
       "Postman",
       "Vercel / Render"
     ],
-    "certification": "World Blazing MERN Stack Developer Certification",
+    "certification": "World Blazing Programming Institute MERN Stack Developer Certification",
     "jobRoles": [
       "MERN Stack Developer",
       "React + Node.js Developer",
@@ -456,8 +925,75 @@
       }
     ],
     "role": "MERN Stack Developer",
-    "salary": "₹4 – ₹7.5 LPA",
-    "outcome": "Develop modern single-page applications using JavaScript stack"
+    "salary": "₹3.5 – ₹7 LPA",
+    "outcome": "Develop modern single-page applications using JavaScript stack",
+    "intro": [
+      "This MERN stack course teaches you to build and deploy complete web applications in JavaScript using MongoDB, Express, React and Node.js. It is a five to six month, project-heavy programme with classroom batches in Hadapsar and an online option.",
+      "MERN is popular because one language, JavaScript, runs the whole application. The same developer can build a React interface, write an Express API on Node.js and store data in MongoDB. Startups and product companies like this because a small team can ship features quickly, and many service companies also hire React and Node.js developers for client projects.",
+      "The course assumes you already know basic HTML, CSS and JavaScript, so it starts with modern ES6+ features such as arrow functions, promises and async/await. You then learn React with hooks, routing, forms and state management, followed by Node.js and Express for the backend and MongoDB data modelling. Later modules cover JWT-based login, security basics, file uploads or payment integration, testing APIs in Postman, and deploying to Vercel or Render. You finish with an end-to-end MERN project and its documentation on GitHub.",
+      "JavaScript developer openings are common in Pune, including around Kharadi and Magarpatta near Hadapsar. MERN developers are usually offered ₹3.5 LPA to ₹7 LPA for fresher roles. The course also suits developers moving from PHP or other stacks who want to work fully in JavaScript."
+    ],
+    "learningOutcomes": [
+      "Write modern JavaScript using ES6+ features, promises and async/await",
+      "Build React interfaces with components, hooks, routing, forms and shared state",
+      "Create REST APIs with Node.js and Express, including middleware and error handling",
+      "Design MongoDB collections and write queries for real application data",
+      "Add signup, login and protected routes using JWT authentication",
+      "Test APIs in Postman and manage code with Git and GitHub",
+      "Deploy a MERN application to Vercel or Render and document it for recruiters"
+    ],
+    "projects": [
+      {
+        "title": "Job Portal for Freshers",
+        "description": "Companies post openings and candidates apply with a resume upload, built with React, Express, MongoDB and role-based JWT login."
+      },
+      {
+        "title": "Food Ordering App",
+        "description": "A menu, cart and order tracking app with a Node.js API and an admin panel to update dishes and order status."
+      },
+      {
+        "title": "Team Task Manager",
+        "description": "A Kanban-style board where users create projects, assign tasks and move them between stages, with data stored in MongoDB."
+      },
+      {
+        "title": "Blog Platform with Comments",
+        "description": "Users write posts, upload images and comment, with the frontend deployed on Vercel and the API on Render."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a non-IT graduate join the MERN stack course?",
+        "answer": "Yes, provided you first learn basic HTML, CSS and JavaScript, since this course builds on them. Many non-IT graduates take our full stack web development course or programming classes first and then move to MERN. Talk to the trainer in the free demo and they will suggest the right starting point for you."
+      },
+      {
+        "question": "What do I need to know before joining?",
+        "answer": "You should be able to build a simple web page with HTML and CSS and understand JavaScript basics such as variables, functions, arrays and loops. Familiarity with using the browser console helps. Node.js, Express, React and MongoDB are all taught from the beginning within the course."
+      },
+      {
+        "question": "How is MERN different from MEAN and Java full stack?",
+        "answer": "MERN and MEAN both use MongoDB, Express and Node.js, but MERN uses React while MEAN uses Angular for the frontend. React is lighter and widely used in startups; Angular is more structured and common in some enterprise projects. Java full stack uses Java and Spring Boot on the backend and suits banks and large IT services companies."
+      },
+      {
+        "question": "What roles can I apply for after completing MERN?",
+        "answer": "You can apply for MERN Stack Developer, React and Node.js Developer, and Full Stack JavaScript Developer roles. Some students also start as React frontend developers. MERN developers are usually offered ₹3.5 LPA to ₹7 LPA for fresher roles, and deployed projects on GitHub make your profile far stronger."
+      },
+      {
+        "question": "Do you offer offline MERN classes in Hadapsar?",
+        "answer": "Yes. Classes are held in our classroom at Aru Palace Building, Malwadi Road, Hadapsar Gaon, Pune, and online learning is also available. Learning in person helps when you are debugging React and API errors together with the trainer. Call or WhatsApp the institute for current fees and batch timings."
+      },
+      {
+        "question": "How do I book a free demo class for MERN?",
+        "answer": "Fill in the form on the Book Demo page, or call or WhatsApp the institute. Mention what you already know in HTML, CSS and JavaScript so the team can guide you properly. During the demo you can see a live React or Node.js session and ask about EMI and batch options."
+      }
+    ],
+    "relatedCourses": [
+      "mean-stack-web-development-course-in-hadapsar-pune",
+      "full-stack-web-development-course-in-hadapsar-pune",
+      "java-full-stack-web-development-course-in-hadapsar-pune"
+    ],
+    "relatedPosts": [
+      "full-stack-developer-career-2025"
+    ]
   },
   {
     "slug": "mean-stack-web-development-course-in-hadapsar-pune",
@@ -488,7 +1024,7 @@
       "MongoDB",
       "Git & GitHub"
     ],
-    "certification": "World Blazing MEAN Stack Developer Certification",
+    "certification": "World Blazing Programming Institute MEAN Stack Developer Certification",
     "jobRoles": [
       "Angular Developer",
       "MEAN Stack Developer",
@@ -513,11 +1049,79 @@
       }
     ],
     "role": "Angular / MEAN Stack Developer",
-    "salary": "₹3.5 – ₹8.5 LPA",
-    "outcome": "Build scalable Angular-based full stack applications"
+    "salary": "₹3.5 – ₹6.5 LPA",
+    "outcome": "Build scalable Angular-based full stack applications",
+    "intro": [
+      "The MEAN stack course teaches you to build complete web applications with MongoDB, Express, Angular and Node.js, using TypeScript on the frontend. It suits learners who already know basic JavaScript and want to move into structured, enterprise-style development rather than only building simple pages.",
+      "Angular is a common choice in service companies and large internal business systems because it gives teams a fixed structure: components, services, dependency injection, typed code and built-in routing and forms. That structure is why many banking, insurance, logistics and HR portals are written in Angular, and why Angular skills keep appearing in job listings at IT parks such as Magarpatta, Kharadi and Hinjewadi.",
+      "In the classroom, we start with TypeScript and Angular fundamentals, then move to components, services, routing, reactive forms and validation. Once the frontend feels comfortable, you write a Node.js and Express backend, design MongoDB models and connect the two through REST APIs. Later modules cover login, role-based access and deploying a finished application, so you see the full path from an empty folder to a live link.",
+      "Classes run offline at our Hadapsar centre, with an online option, over about 5 to 6 months. A trainer reviews your code as you go, and the course ends with a complete MEAN business application you can show in interviews. MEAN stack roles generally start from ₹3.5 LPA to ₹6.5 LPA, depending on your skills and the company. Call or WhatsApp the institute for current fees and batch timings."
+    ],
+    "learningOutcomes": [
+      "Write typed, readable code in TypeScript and use it across Angular projects",
+      "Build Angular components, services and routed pages for a multi-page single page application",
+      "Create reactive forms with validation and handle application state cleanly",
+      "Develop REST APIs with Node.js and Express, including error handling and middleware",
+      "Design MongoDB collections and models and run create, read, update and delete operations",
+      "Connect an Angular frontend to your own Express API using HttpClient",
+      "Add login, JWT-based authentication and role-based access to protect routes and data",
+      "Deploy a MEAN application and manage your code with Git and GitHub"
+    ],
+    "projects": [
+      {
+        "title": "Employee Leave Management Portal",
+        "description": "An Angular app where employees apply for leave and managers approve or reject it, with role-based dashboards backed by an Express API and MongoDB."
+      },
+      {
+        "title": "Inventory and Billing System for a Small Shop",
+        "description": "Track stock, create invoices and view low-stock alerts, using Angular reactive forms and a Node.js REST API."
+      },
+      {
+        "title": "Clinic Appointment Booking App",
+        "description": "Patients pick a doctor and time slot while staff manage the daily schedule; includes login, validation and deployment to a live URL."
+      },
+      {
+        "title": "Student Course Feedback Dashboard",
+        "description": "Collect feedback through forms and show summaries per course, using Angular routing, services and MongoDB aggregation."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who can join the MEAN stack course?",
+        "answer": "Students and graduates who are comfortable with basic JavaScript can join, as can working developers who want to add Angular and Node.js. If you have never written code, start with our Basic Programming course or the general Full Stack course first, because MEAN assumes you already understand variables, functions and loops."
+      },
+      {
+        "question": "What is the difference between MEAN and MERN stack?",
+        "answer": "Both use MongoDB, Express and Node.js on the backend. MEAN uses Angular for the frontend, which is a full framework with TypeScript, built-in routing and forms, and is common in enterprise and service-company projects. MERN uses React, a lighter library popular with startups and product teams. Pick MEAN if you prefer structure or are targeting Angular job openings."
+      },
+      {
+        "question": "Do I need to know TypeScript before joining?",
+        "answer": "No. The course begins with TypeScript basics before Angular, because Angular is written in TypeScript. You only need working knowledge of JavaScript, such as functions, arrays and objects. We cover types, interfaces and classes in the classroom with practice exercises so that Angular code makes sense when you reach it."
+      },
+      {
+        "question": "Which jobs can I apply for after this course?",
+        "answer": "You can apply for Angular Developer, MEAN Stack Developer and Full Stack JavaScript Developer roles. MEAN stack roles generally start from ₹3.5 LPA to ₹6.5 LPA, depending on your skills, portfolio and company. Your final MEAN business application and GitHub profile will be the main things recruiters look at."
+      },
+      {
+        "question": "Are MEAN stack classes held offline in Hadapsar?",
+        "answer": "Yes. Classes are held at our centre in Aru Palace Building, Malwadi Road, Hadapsar Gaon, which is convenient for students from Magarpatta, Kharadi and nearby areas. An online option is also available. Call or WhatsApp the institute for current fees and batch timings."
+      },
+      {
+        "question": "How do I book a free demo class?",
+        "answer": "Use the Book Demo page on our website or call or WhatsApp the institute. In the demo you can see how a class runs, ask the trainer about Angular versus React, and check whether your JavaScript level is enough to start MEAN directly."
+      }
+    ],
+    "relatedCourses": [
+      "mern-stack-web-development-course-in-hadapsar-pune",
+      "full-stack-web-development-course-in-hadapsar-pune",
+      "java-full-stack-web-development-course-in-hadapsar-pune"
+    ],
+    "relatedPosts": [
+      "full-stack-developer-career-2025"
+    ]
   },
   {
-    "slug": "programming-clasess-in-hadapsar-pune",
+    "slug": "programming-classes-in-hadapsar-pune",
     "title": "Basic Programming & Logical Thinking",
     "shortDescription": "Foundation course to build logic using C / Python, flowcharts and problem solving skills.",
     "category": "Programming Foundation",
@@ -527,7 +1131,7 @@
     "badge": "Foundation Course",
     "image": "/images/logical.png",
     "modules": [
-      "Introduction to programmings and programming",
+      "Introduction to programming and problem solving",
       "Flowcharts, algorithms and problem breakdown",
       "Basic syntax in C / Python (institute preference)",
       "Variables, operators and expressions",
@@ -541,7 +1145,7 @@
       "CodeBlocks / VS Code",
       "Online judges / practice platforms"
     ],
-    "certification": "World Blazing Programming Foundation Certification",
+    "certification": "World Blazing Programming Institute Programming Foundation Certification",
     "jobRoles": [
       "Strong base for any IT / coding course",
       "Helps for higher level courses like Full Stack, Data and Testing"
@@ -566,7 +1170,75 @@
     ],
     "role": "Programming Foundation (Entry Level)",
     "salary": "Depends on next advanced course",
-    "outcome": "Build strong logic & confidence to move into IT careers"
+    "outcome": "Build strong logic & confidence to move into IT careers",
+    "intro": [
+      "Our Basic Programming and Logical Thinking course is a first step for people who have never coded, or who tried and felt lost. In 2 to 3 months you learn to think through a problem, write it as a flowchart, and turn it into working code in C or Python.",
+      "Most beginners do not struggle with syntax. They struggle with logic: knowing which loop to use, how to break a problem into steps, or why a program gives the wrong answer. Advanced courses such as Full Stack, Data Analytics or Software Testing move quickly and assume this logic is already in place. This course builds it slowly, so later courses feel manageable instead of overwhelming.",
+      "Classes start with flowcharts and algorithms on paper before any typing. Then we move to variables, operators, conditions and loops, followed by functions, simple arrays and small programs such as number patterns, series and calculators. Every topic comes with exercises, and you practise on VS Code or CodeBlocks and on online practice platforms so you can keep solving problems at home.",
+      "This is a foundation course, so it does not lead directly to a job. Salary depends on the advanced course you take next. Classes run offline at our Hadapsar centre with an online option. It is open to 10th and 12th students, diploma holders, graduates from any stream and non-IT learners. Call or WhatsApp the institute for current fees and batch timings."
+    ],
+    "learningOutcomes": [
+      "Break a problem into clear steps and draw it as a flowchart or algorithm",
+      "Write basic programs in C or Python using correct syntax",
+      "Use variables, operators and expressions to perform calculations",
+      "Apply if-else conditions and for and while loops to control program flow",
+      "Write reusable functions and organise a program into small parts",
+      "Work with arrays to store and process lists of values",
+      "Solve pattern, series and number problems on online practice platforms",
+      "Read an error message and debug a simple program on your own"
+    ],
+    "projects": [
+      {
+        "title": "Student Marksheet Calculator",
+        "description": "Take marks for several subjects, calculate total, percentage and grade, and print a formatted result using conditions and loops."
+      },
+      {
+        "title": "Simple ATM Menu Program",
+        "description": "A menu-driven program for balance check, deposit and withdrawal with input validation, built with functions."
+      },
+      {
+        "title": "Number and Pattern Toolkit",
+        "description": "A collection of programs for prime checks, Fibonacci series, factorials and star patterns to practise loop logic."
+      },
+      {
+        "title": "Number Guessing Game",
+        "description": "The program picks a number and gives higher or lower hints until the player guesses it, counting the attempts."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who should join the basic programming course?",
+        "answer": "It is meant for absolute beginners: 10th and 12th students, diploma holders, graduates from any stream and people from non-IT backgrounds. It is also useful if you tried learning to code before and found it confusing. No prior computer science knowledge is needed, only basic computer use."
+      },
+      {
+        "question": "Should I take this course before Python or Full Stack?",
+        "answer": "If you have never written code, yes. Python and Full Stack courses move fast and expect you to already understand loops, conditions and functions. This course builds that logic over 2 to 3 months, so you can follow advanced classes without falling behind. If you already code comfortably, you can start the advanced course directly."
+      },
+      {
+        "question": "Will I learn C or Python in this course?",
+        "answer": "You learn the basics in C or Python, depending on the institute's plan for your batch. The language matters less than the logic, because flowcharts, conditions, loops and functions work the same way in both. Ask during the demo which language your batch will use."
+      },
+      {
+        "question": "Can I get a job after this course alone?",
+        "answer": "This is a foundation course, so it is not designed to make you job-ready by itself. It prepares you for advanced courses such as Full Stack, Python, Data Analytics or Software Testing, and your salary will depend on the course you take next. It also helps with aptitude and logic rounds in campus tests."
+      },
+      {
+        "question": "Are classes held offline in Hadapsar?",
+        "answer": "Yes. Classes run at our centre in Aru Palace Building, Malwadi Road, Hadapsar Gaon, with an online option as well. Classroom learning helps beginners because the trainer can sit with you and fix a stuck program on the spot. Call or WhatsApp the institute for current fees and batch timings."
+      },
+      {
+        "question": "How do I book a free demo class?",
+        "answer": "Book through the Book Demo page on the website, or call or WhatsApp the institute. The demo shows how logic-building classes run, and you can discuss with the trainer whether to start here or go directly into an advanced course."
+      }
+    ],
+    "relatedCourses": [
+      "python-classes-in-hadapsar-pune",
+      "full-stack-web-development-course-in-hadapsar-pune",
+      "software-testing-course-in-hadapsar-pune"
+    ],
+    "relatedPosts": [
+      "best-it-courses-hadapsar-pune"
+    ]
   },
   {
     "slug": "excel-basic-to-advanced-course-in-hadapsar-pune",
@@ -594,7 +1266,7 @@
       "Microsoft Excel",
       "Google Sheets (basics)"
     ],
-    "certification": "World Blazing Excel Professional Certification",
+    "certification": "World Blazing Programming Institute Excel Professional Certification",
     "jobRoles": [
       "Data Analyst (Entry level)",
       "Business Analyst",
@@ -622,6 +1294,74 @@
     ],
     "role": "Excel Data Specialist",
     "salary": "₹2.5 – ₹5 LPA",
-    "outcome": "Create professional reports, dashboards and automate Excel tasks"
+    "outcome": "Create professional reports, dashboards and automate Excel tasks",
+    "intro": [
+      "Our Excel Basic to Advanced course takes you from entering data in a blank sheet to building dashboards, pivot tables and simple macros. It runs for 2 to 3 months and is designed for office staff, commerce and business students, and anyone whose job involves reports and numbers.",
+      "Excel is still the everyday tool in accounts, HR, sales, operations and back-office teams. Interview tests for MIS executive, accounts and junior analyst roles often ask candidates to use VLOOKUP, build a pivot table or clean a messy sheet on the spot. Being quick and accurate in Excel saves hours each week and makes you the person others ask for help. Excel proficiency typically adds ₹0.5 to 1 LPA to a baseline salary, depending on role and company.",
+      "In class, you first learn the interface, formatting and basic calculations, then move to functions such as SUM, IF, VLOOKUP, INDEX-MATCH, SUMIF and COUNTIF, including nested formulas. Next come data validation, conditional formatting, sorting, filtering and removing duplicates, followed by pivot tables, charts and an introduction to macros and VBA. Every topic is practised on realistic sample data, and you finish with financial models, dashboards and reports. Google Sheets basics are covered too.",
+      "Classes are held offline at our Hadapsar centre, with an online option. Working in a classroom helps here, because the trainer can look at your sheet, spot a broken formula or a wrong cell reference, and show a faster shortcut on the spot. You are welcome to bring sample formats from your own office work, with sensitive data removed, and practise on them. Call or WhatsApp the institute for current fees and batch timings."
+    ],
+    "learningOutcomes": [
+      "Enter, format and organise data cleanly with tables, number formats and freeze panes",
+      "Use SUM, IF, VLOOKUP and INDEX-MATCH to calculate and look up values across sheets",
+      "Write SUMIF, COUNTIF and nested formulas for conditional summaries",
+      "Apply data validation and conditional formatting to prevent errors and highlight key values",
+      "Sort, filter and remove duplicates to clean raw data before reporting",
+      "Summarise large datasets with pivot tables and present them with charts",
+      "Record simple macros and edit basic VBA to automate repetitive tasks",
+      "Build a one-page dashboard and share work using Google Sheets"
+    ],
+    "projects": [
+      {
+        "title": "Monthly Sales Dashboard",
+        "description": "Turn a raw sales export into a dashboard with pivot tables, region-wise charts and top-product highlights."
+      },
+      {
+        "title": "Employee Attendance and Salary Sheet",
+        "description": "Calculate working days, leaves and net pay using IF, COUNTIF and lookups, with validation to block wrong entries."
+      },
+      {
+        "title": "Personal or Small Business Budget Model",
+        "description": "A financial model that tracks income and expenses by month and flags overspending with conditional formatting."
+      },
+      {
+        "title": "Automated Report Formatter",
+        "description": "A recorded and edited macro that cleans, formats and summarises a daily data file with one click."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who can join the Excel course?",
+        "answer": "Office and administrative staff, commerce and business students, graduates, and career switchers can all join. If you can use a computer and type, you can start from the basic level. Working professionals often join to speed up their daily reports, while students join to clear Excel tests in job interviews."
+      },
+      {
+        "question": "What is the difference between this Excel course and the Data Analytics course?",
+        "answer": "This course goes deep into one tool, Excel, covering formulas, pivot tables, dashboards and basic macros. The Data Analytics course is broader and prepares you for analyst roles and adds more tools for working with data alongside Excel. Many learners take Excel first, then move to Data Analytics if they want an analyst career."
+      },
+      {
+        "question": "Do I need any prior Excel knowledge?",
+        "answer": "No. The course starts with the interface, navigation and basic formatting. If you already know the basics, the early weeks act as a quick revision before you reach advanced functions, pivot tables and macros, where most learners gain the most."
+      },
+      {
+        "question": "Which jobs or uses does this course help with?",
+        "answer": "It supports roles such as entry-level data analyst, business analyst, junior financial analyst, MIS and administrative or executive assistant. Excel proficiency typically adds ₹0.5 to 1 LPA to a baseline salary, depending on role and company. It is equally useful for managing your own business accounts or stock."
+      },
+      {
+        "question": "Are Excel classes offline in Hadapsar?",
+        "answer": "Yes. Classes are held at our centre in Aru Palace Building, Malwadi Road, Hadapsar Gaon, and an online option is available. Weekday and weekend timing may vary by batch, so call or WhatsApp the institute for current fees and batch timings."
+      },
+      {
+        "question": "How do I book a free demo?",
+        "answer": "Book from the Book Demo page on the website or call or WhatsApp the institute. During the demo you can tell the trainer your current Excel level and the kind of work you do, and they can advise which modules will help you most."
+      }
+    ],
+    "relatedCourses": [
+      "data-analytics-course-in-hadapsar-pune",
+      "data-science-course-in-hadapsar-pune"
+    ],
+    "relatedPosts": [
+      "data-analyst-career-india",
+      "data-analytics-roadmap-2025"
+    ]
   }
 ]

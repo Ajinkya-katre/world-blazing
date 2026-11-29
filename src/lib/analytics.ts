@@ -42,13 +42,8 @@ export function trackEvent(params: GAEventParams): void {
     ...rest,
   };
 
-  // Try to use gtag if available
-  const gtag = window.gtag;
-  if (typeof gtag === "function") {
-    gtag("event", event, eventData);
-  }
-
-  // Always push to dataLayer as fallback
+  // GA4 is loaded only through GTM (GTM-PPT5TT76), so events go through the dataLayer
+  // only. Calling gtag() here as well would send every event to GA4 twice.
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({
     event,

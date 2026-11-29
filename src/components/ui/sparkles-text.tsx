@@ -116,14 +116,22 @@ export const SparklesText: React.FC<SparklesTextProps> = ({
           if (star.lifespan <= 0) {
             return generateStar()
           } else {
-            return { ...star, lifespan: star.lifespan - 0.1 }
+            return { ...star, lifespan: star.lifespan - 1 }
           }
         })
       )
     }
 
+    // Sparkles are decoration only. Skip them on small screens and for users who prefer
+    // reduced motion, and tick once per second: the previous 100 ms interval re-rendered
+    // this component 10 times a second forever and was the main source of blocking time.
+    const skip =
+      window.matchMedia("(max-width: 767px)").matches ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    if (skip) return
+
     initializeStars()
-    const interval = setInterval(updateStars, 100)
+    const interval = setInterval(updateStars, 1000)
 
     return () => clearInterval(interval)
   }, [colors.first, colors.second, sparklesCount])

@@ -39,7 +39,7 @@ export default function TimelineSection() {
               <Image
                 key={idx}
                 src={img}
-                alt={`World Blazing ${item.year}`}
+                alt={`World Blazing Programming Institute ${item.year}`}
                 width={500}
                 height={300}
                 loading="lazy"

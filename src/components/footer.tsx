@@ -25,9 +25,10 @@ export default function Footer() {
           <div>
             <Image
               src="/images/wb_logo_new.png"
-              alt="World Blazing Logo"
+              alt="World Blazing Programming Institute Logo"
               width={200}
               height={200}
+              sizes="200px"
               className="mb-4"
             />
           </div>
@@ -41,7 +42,7 @@ export default function Footer() {
                 <li><Link href="/about-us" className="hover:text-indigo-500" aria-label="About Us">About Us</Link></li>
                 <li><Link href="/courses" className="hover:text-indigo-500" aria-label="Courses">Courses</Link></li>
                 <li><Link href="/gallery" className="hover:text-indigo-500" aria-label="Gallery">Gallery</Link></li>
-                <li><Link href="/digital-marketing" className="hover:text-indigo-500" aria-label="Digital Marketing">Digital Marketing</Link></li>
+                <li><Link href="/courses/digital-marketing-course-in-hadapsar-pune" className="hover:text-indigo-500" aria-label="Digital Marketing">Digital Marketing</Link></li>
                 <li><Link href="/blog" className="hover:text-indigo-500" aria-label="Blog">Blog</Link></li>
                 <li><Link href="/placements" className="hover:text-indigo-500" aria-label="Placements">Placements</Link></li>
                 <li><Link href="/contact-us" className="hover:text-indigo-500" aria-label="Contact Us">Contact</Link></li>
@@ -99,7 +100,7 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row justify-between text-xs text-neutral-500 dark:text-neutral-400 text-center sm:text-left gap-2">
 
           <p>
-            © 2026 World Blazing — All Rights Reserved.
+            © 2026 World Blazing Programming Institute — All Rights Reserved.
           </p>
 
           <p>

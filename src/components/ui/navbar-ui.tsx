@@ -104,11 +104,18 @@ export const NavbarUi = () => {
         <Link href="/" className="inline-flex items-center gap-2 text-lg font-semibold text-zinc-950 dark:text-white">
           <Image
             src={Logo}
-            alt="World Blazing Logo"
+            alt="World Blazing Programming Institute Logo"
             width={52}
             height={52}
+            priority
           />
-          World Blazing
+          {/* Full brand name, stacked so it doesn't crowd the menu */}
+          <span className="flex flex-col leading-tight">
+            <span>World Blazing</span>
+            <span className="text-xs font-medium text-zinc-600 dark:text-zinc-400">
+              Programming Institute
+            </span>
+          </span>
         </Link>
 
       <div className="hidden md:flex items-center gap-2">
@@ -178,12 +185,13 @@ export const NavbarUi = () => {
 
       <button
         onClick={() => setMenuOpen((current) => !current)}
-        className="md:hidden flex flex-col gap-1.5 p-1 bg-transparent border-0"
+        className="md:hidden flex h-11 w-11 flex-col items-center justify-center gap-1.5 rounded-lg border border-zinc-200 bg-white dark:border-neutral-700 dark:bg-neutral-900"
         aria-label="Toggle mobile menu"
+        aria-expanded={menuOpen}
       >
-        <span className={`block w-6 h-0.5 bg-zinc-800 transition-transform ${menuOpen ? 'rotate-45 translate-y-2' : ''}`} />
-        <span className={`block w-6 h-0.5 bg-zinc-800 transition-opacity ${menuOpen ? 'opacity-0' : ''}`} />
-        <span className={`block w-6 h-0.5 bg-zinc-800 transition-transform ${menuOpen ? '-rotate-45 -translate-y-2' : ''}`} />
+        <span className={`block w-6 h-[2.5px] rounded bg-zinc-800 dark:bg-zinc-100 transition-transform ${menuOpen ? 'rotate-45 translate-y-2' : ''}`} />
+        <span className={`block w-6 h-[2.5px] rounded bg-zinc-800 dark:bg-zinc-100 transition-opacity ${menuOpen ? 'opacity-0' : ''}`} />
+        <span className={`block w-6 h-[2.5px] rounded bg-zinc-800 dark:bg-zinc-100 transition-transform ${menuOpen ? '-rotate-45 -translate-y-2' : ''}`} />
       </button>
 
       {menuOpen && (
